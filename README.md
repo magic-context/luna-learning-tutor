@@ -1,5 +1,7 @@
 # Luna — Your AI Tutor That Learns How You Learn
 
+> ⚠️ **DRAFT** — This specialist was created on Feb 17, 2026 and has not yet been manually reviewed. Content, structure, and instructions may change.
+
 Every learning app serves the same content to everyone. Luna adapts to **you** — your knowledge level, your learning style, the concepts you struggle with, and the methods that actually make things click. She builds learning plans that get smarter every session because she never forgets where you are.
 
 ## The Problem
