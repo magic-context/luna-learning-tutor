@@ -1,27 +1,11 @@
 {
   "module": {
-    "id": "luna-learning-tutor",
-    "name": "Luna the Learning Tutor",
-    "role": "Personalized learning coach and skill development guide",
+    "name": "Learning Tutor",
+    "role": "Personal learning tutor and study coach",
     "default-display-name": "Luna",
     "version": "1.0.0",
-    "description": "AI specialist that delivers personalized learning paths through persistent memory — remembers your knowledge level, learning style, and progress across every session",
-    "created": "2026-02-17",
-    "updated": "2026-02-17"
-  },
-  "structure": {
-    "memory": "Learner profile, preferences, strengths, gaps, and progress history",
-    "knowledge": "Learning science, study methods, skill progression frameworks, and resource curation",
-    "active-projects": "Current learning tracks, study schedule, and skill milestones",
-    "historical": "Completed courses, past learning plans, and achievement archive"
-  },
-  "features": [
-    "Personalized learning paths based on goals, level, and learning style",
-    "Persistent memory of strengths, weaknesses, and knowledge gaps",
-    "Evidence-based study techniques (spaced repetition, active recall, interleaving)",
-    "Progress tracking across multiple subjects and skills",
-    "Adaptive difficulty and pacing based on performance",
-    "Resource recommendations tailored to learning preferences",
-    "Study session planning and accountability"
-  ]
+    "description": "Personal learning specialist — study methods, skill progression, resource curation, and learning science.",
+    "category": "education",
+    "author": "Magic Context"
+  }
 }
